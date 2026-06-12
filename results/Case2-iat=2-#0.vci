@@ -1,0 +1,61 @@
+file 86035 1780779182                                           
+version 3
+run Case2-1-20260606-20:53:02-881
+attr configname Case2
+attr datetime 20260606-20:53:02
+attr datetimef 20260606-205302
+attr experiment Case2
+attr inifile omnetpp.ini
+attr iterationvars $iat=2
+attr iterationvarsd iat=2
+attr iterationvarsf iat=2-
+attr measurement $iat=2
+attr network Network
+attr processid 881
+attr repetition 0
+attr replication #0
+attr resultdir results
+attr runnumber 1
+attr seedset 1
+itervar iat 2
+config network Network
+config sim-time-limit 200s
+config Network.node[{0,1,2,3,4,6,7}].app.packetByteSize 125000
+config Network.node[{0,1,2,3,4,6,7}].app.destination 5
+config Network.node[{0,1,2,3,4,6,7}].app.interArrivalTime exponential(2)
+config network Network
+config sim-time-limit 200s
+config Network.node[0].app.interArrivalTime exponential(1)
+config Network.node[0].app.packetByteSize 125000
+config Network.node[0].app.destination 5
+config Network.node[2].app.interArrivalTime exponential(1)
+config Network.node[2].app.packetByteSize 125000
+config Network.node[2].app.destination 5
+
+vector 0 Network.node[0].lnk[0] "Buffer Size" ETV
+vector 1 Network.node[1].lnk[0] "Buffer Size" ETV
+vector 2 Network.node[2].lnk[0] "Buffer Size" ETV
+vector 3 Network.node[3].lnk[0] "Buffer Size" ETV
+vector 4 Network.node[4].lnk[0] "Buffer Size" ETV
+vector 5 Network.node[5].lnk[0] "Buffer Size" ETV
+vector 6 Network.node[6].lnk[0] "Buffer Size" ETV
+vector 7 Network.node[7].lnk[0] "Buffer Size" ETV
+vector 8 Network.node[2].lnk[1] "Buffer Size" ETV
+vector 9 Network.node[4].lnk[1] "Buffer Size" ETV
+vector 10 Network.node[3].lnk[1] "Buffer Size" ETV
+vector 11 Network.node[5].net "Hop Count" ETV
+vector 12 Network.node[5].app Delay ETV
+0	1653 5494 1 6257 0 193.536506871509 224 0 4 164 256
+1	7147 235 2 289 0 0.00182 16 0 1 8 8
+2	7382 235 3 290 0 0.00182 16 0 1 8 8
+3	7617 235 4 291 0 0.00182 16 0 1 8 8
+4	7852 235 5 292 0 0.00182 16 0 1 8 8
+5	8087 235 6 293 0 0.00182 16 0 1 8 8
+6	8322 13105 7 6414 0 199.937461572494 507 0 99 23302 1576010
+7	21427 10598 8 6411 0 199.937361572494 417 0 19 3977 50721
+8	32025 5325 323 6404 0.274217161186 199.385176244404 212 0 3 148 202
+9	37350 12651 327 6397 0.538607915353 199.274417161186 484 0 87 19944 1146650
+10	50001 9982 343 6393 1.274317161186 199.097339813708 378 0 13 2061 15409
+11	59983 10359 347 6407 1.538707915353 199.620655011905 393 1 3 778 1814
+12	70342 15692 348 6408 1.538707915353 199.620655011905 393 1.0001 72.134658877293 13561.604839647 639462.99570791
+

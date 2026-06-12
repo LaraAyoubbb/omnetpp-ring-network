@@ -1,0 +1,55 @@
+file 86663 1780778953                                           
+version 3
+run General-0-20260606-20:49:13-788
+attr configname General
+attr datetime 20260606-20:49:13
+attr datetimef 20260606-204913
+attr experiment General
+attr inifile omnetpp.ini
+attr iterationvars ""
+attr iterationvarsd ""
+attr iterationvarsf ""
+attr measurement ""
+attr network Network
+attr processid 788
+attr repetition 0
+attr replication #0
+attr resultdir results
+attr runnumber 0
+attr seedset 0
+config network Network
+config sim-time-limit 200s
+config Network.node[0].app.interArrivalTime exponential(1)
+config Network.node[0].app.packetByteSize 125000
+config Network.node[0].app.destination 5
+config Network.node[2].app.interArrivalTime exponential(1)
+config Network.node[2].app.packetByteSize 125000
+config Network.node[2].app.destination 5
+
+vector 0 Network.node[0].lnk[0] "Buffer Size" ETV
+vector 1 Network.node[1].lnk[0] "Buffer Size" ETV
+vector 2 Network.node[2].lnk[0] "Buffer Size" ETV
+vector 3 Network.node[3].lnk[0] "Buffer Size" ETV
+vector 4 Network.node[4].lnk[0] "Buffer Size" ETV
+vector 5 Network.node[5].lnk[0] "Buffer Size" ETV
+vector 6 Network.node[6].lnk[0] "Buffer Size" ETV
+vector 7 Network.node[7].lnk[0] "Buffer Size" ETV
+vector 8 Network.node[2].lnk[1] "Buffer Size" ETV
+vector 9 Network.node[3].lnk[1] "Buffer Size" ETV
+vector 10 Network.node[4].lnk[1] "Buffer Size" ETV
+vector 11 Network.node[5].net "Hop Count" ETV
+vector 12 Network.node[5].app Delay ETV
+0	1389 10271 1 6810 0 199.155390204255 413 0 9 1823 10415
+1	11660 235 2 289 0 0.00182 16 0 1 8 8
+2	11895 235 3 290 0 0.00182 16 0 1 8 8
+3	12130 235 4 291 0 0.00182 16 0 1 8 8
+4	12365 235 5 292 0 0.00182 16 0 1 8 8
+5	12600 235 6 293 0 0.00182 16 0 1 8 8
+6	12835 10081 7 6820 0 199.155590204255 404 0 1 202 202
+7	22916 10127 8 6815 0 199.155490204255 406 0 1 203 203
+8	33043 9535 330 6830 1.859604212075 199.64888529358 377 0 10 1241 6461
+9	42578 9490 343 6834 2.859704212075 199.64898529358 374 0 1 187 187
+10	52068 9816 367 6803 3.859804212075 198.649252527223 372 0 1 186 186
+11	61884 10002 376 6837 3.898860388484 199.649352527223 379 3 3 1137 3411
+12	71886 14776 377 6838 3.898860388484 199.649352527223 379 3.0003 12.408766141614 2616.6142072202 20386.806800347
+
